@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/balapoll/secure-node-app#readme",
   "dependencies": {
-    "express": "^4.16.0",
-    "lodash": "^4.17.15"
+    "express": "^4.20.0",
+    "lodash": "^4.17.21"
   }
 }
